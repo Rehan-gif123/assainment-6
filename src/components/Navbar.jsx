@@ -1,10 +1,12 @@
+import { asset } from '../utils/asset';
+
 const Navbar = ({ cartCount }) => {
   return (
     <header className="w-full bg-white">
       <nav className="page-container flex h-[80px] items-center justify-between">
         <a href="#" className="inline-flex items-center">
           <img
-            src="/images/digi-tools.png"
+            src={asset('images/digi-tools.png')}
             alt="DigiTools"
             className="h-7 w-auto object-contain"
           />
@@ -45,7 +47,7 @@ const Navbar = ({ cartCount }) => {
             aria-label="Cart"
           >
             <img
-              src="/images/products/shopping-cart.png"
+              src={asset('images/products/shopping-cart.png')}
               alt="Cart"
               className="h-4 w-4 object-contain"
             />

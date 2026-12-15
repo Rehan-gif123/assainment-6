@@ -1,3 +1,5 @@
+import { asset } from '../utils/asset';
+
 const Banner = () => {
   return (
     <section className="page-container pb-[60px] pt-10">
@@ -34,7 +36,7 @@ const Banner = () => {
               href="#steps"
               className="inline-flex items-center gap-2 rounded-full border border-brand px-7 py-3 text-[15px] font-semibold text-brand"
             >
-              <img src="/images/Play.png" alt="" className="h-4 w-4" />
+              <img src={asset('images/Play.png')} alt="" className="h-4 w-4" />
               Watch Demo
             </a>
           </div>
@@ -42,7 +44,7 @@ const Banner = () => {
 
         <div className="overflow-hidden rounded-[20px]">
           <img
-            src="/images/banner.png"
+            src={asset('images/banner.png')}
             alt="Digital workflow tools"
             className="h-full w-full object-cover"
           />

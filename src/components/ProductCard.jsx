@@ -1,3 +1,5 @@
+import { asset } from '../utils/asset';
+
 const tagStyles = {
   'best-seller': 'bg-[#FDE7C7] text-[#B45309]',
   popular: 'bg-[#EDE4FF] text-[#4F39F6]',
@@ -23,7 +25,7 @@ const ProductCard = ({ product, onBuyNow }) => {
 
       <div className="mb-4 flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border border-[#E5E7EB] bg-[#F9FAFB]">
         <img
-          src={product.icon}
+          src={asset(product.icon)}
           alt=""
           width={32}
           height={32}
