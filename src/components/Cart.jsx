@@ -18,11 +18,15 @@ const Cart = ({ cartItems, onRemove, onCheckout }) => {
                 className="flex items-center justify-between rounded-[12px] bg-[#F9FAFB] px-4 py-3"
               >
                 <div className="flex items-center gap-4">
-                  <img
-                    src={item.icon}
-                    alt=""
-                    className="h-10 w-10 object-contain"
-                  />
+                  <div className="flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border border-[#E5E7EB] bg-[#F9FAFB]">
+                    <img
+                      src={item.icon}
+                      alt=""
+                      width={32}
+                      height={32}
+                      className="h-8 w-8 object-contain"
+                    />
+                  </div>
                   <div>
                     <p className="text-[16px] font-semibold text-[#171717]">
                       {item.name}
@@ -52,7 +56,7 @@ const Cart = ({ cartItems, onRemove, onCheckout }) => {
           <button
             type="button"
             onClick={onCheckout}
-            className="btn mt-6 h-12 min-h-0 w-full rounded-full border-none bg-brand text-[16px] font-semibold normal-case text-white hover:bg-brand-dark"
+            className="btn mt-6 h-12 min-h-0 w-full rounded-full border-none bg-brand-gradient text-[16px] font-semibold normal-case text-white hover:opacity-90"
           >
             Proceed To Checkout
           </button>

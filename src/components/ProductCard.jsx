@@ -1,6 +1,6 @@
 const tagStyles = {
   'best-seller': 'bg-[#FDE7C7] text-[#B45309]',
-  popular: 'bg-[#DBEAFE] text-[#1D4ED8]',
+  popular: 'bg-[#EDE4FF] text-[#4F39F6]',
   new: 'bg-[#DCFCE7] text-[#15803D]',
 };
 
@@ -21,11 +21,15 @@ const ProductCard = ({ product, onBuyNow }) => {
         {product.tag}
       </span>
 
-      <img
-        src={product.icon}
-        alt=""
-        className="mb-4 h-12 w-12 object-contain"
-      />
+      <div className="mb-4 flex h-[60px] w-[60px] shrink-0 items-center justify-center rounded-full border border-[#E5E7EB] bg-[#F9FAFB]">
+        <img
+          src={product.icon}
+          alt=""
+          width={32}
+          height={32}
+          className="h-8 w-8 object-contain"
+        />
+      </div>
 
       <h3 className="mb-2 text-[20px] font-bold text-[#171717]">
         {product.name}
@@ -68,7 +72,7 @@ const ProductCard = ({ product, onBuyNow }) => {
       <button
         type="button"
         onClick={() => onBuyNow(product)}
-        className="btn h-12 min-h-0 w-full rounded-full border-none bg-brand text-[15px] font-semibold normal-case text-white hover:bg-brand-dark"
+        className="btn h-12 min-h-0 w-full rounded-full border-none bg-brand-gradient text-[15px] font-semibold normal-case text-white hover:opacity-90"
       >
         Buy Now
       </button>

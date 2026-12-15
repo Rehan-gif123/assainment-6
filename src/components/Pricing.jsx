@@ -63,7 +63,7 @@ const Pricing = () => {
             key={plan.name}
             className={`relative flex flex-col rounded-[20px] p-8 ${
               plan.featured
-                ? 'bg-brand text-white shadow-lg'
+                ? 'bg-brand-gradient text-white shadow-lg'
                 : 'border border-[#E5E7EB] bg-white shadow-sm'
             }`}
           >
@@ -126,7 +126,7 @@ const Pricing = () => {
               className={`btn mt-8 h-12 min-h-0 w-full rounded-full border-none text-[15px] font-semibold normal-case ${
                 plan.featured
                   ? 'bg-white text-brand hover:bg-white/90'
-                  : 'bg-brand text-white hover:bg-brand-dark'
+                  : 'bg-brand-gradient text-white hover:opacity-90'
               }`}
             >
               {plan.button}

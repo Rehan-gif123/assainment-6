@@ -3,9 +3,13 @@ const Banner = () => {
     <section className="page-container pb-[60px] pt-10">
       <div className="grid grid-cols-2 items-center gap-[60px]">
         <div>
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-brand-soft px-4 py-1.5">
-            <span className="h-2 w-2 rounded-full bg-brand"></span>
-            <span className="text-[13px] font-medium text-brand">
+          <div className="mb-6 inline-flex items-center gap-2.5 rounded-full bg-[#E1E7FF] px-4 py-1.5">
+            <span className="relative flex h-4 w-4 items-center justify-center">
+              <span className="absolute inset-0 rounded-full bg-[#C0BAFD]/70"></span>
+              <span className="absolute inset-[3px] rounded-full bg-[#957BFB]/80"></span>
+              <span className="relative h-2 w-2 rounded-full bg-brand-gradient"></span>
+            </span>
+            <span className="bg-brand-gradient bg-clip-text text-[13px] font-medium text-transparent">
               New: AI-Powered Tools Available
             </span>
           </div>
@@ -22,7 +26,7 @@ const Banner = () => {
           <div className="flex items-center gap-4">
             <a
               href="#products"
-              className="rounded-full bg-brand px-7 py-3 text-[15px] font-semibold text-white"
+              className="rounded-full bg-brand-gradient px-7 py-3 text-[15px] font-semibold text-white"
             >
               Explore Products
             </a>

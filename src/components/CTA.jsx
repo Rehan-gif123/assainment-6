@@ -1,6 +1,6 @@
 const CTA = () => {
   return (
-    <section id="cta" className="bg-brand py-20 text-white">
+    <section id="cta" className="bg-brand-gradient py-20 text-white">
       <div className="page-container text-center">
         <h2 className="mb-4 text-[36px] font-extrabold">
           Ready To Transform Your Workflow?

@@ -41,7 +41,7 @@ const Steps = () => {
               key={step.id}
               className="relative rounded-[20px] border border-[#E5E7EB] bg-white px-8 py-10 text-center shadow-sm"
             >
-              <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-brand text-[13px] font-bold text-white">
+              <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full bg-brand-gradient text-[13px] font-bold text-white">
                 {step.id}
               </span>
 

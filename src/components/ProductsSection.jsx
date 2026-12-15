@@ -30,7 +30,7 @@ const ProductsSection = ({
             onClick={() => setActiveTab('products')}
             className={`rounded-full px-8 py-2.5 text-[15px] font-semibold transition ${
               activeTab === 'products'
-                ? 'bg-brand text-white'
+                ? 'bg-brand-gradient text-white'
                 : 'bg-transparent text-brand'
             }`}
           >
@@ -41,7 +41,7 @@ const ProductsSection = ({
             onClick={() => setActiveTab('cart')}
             className={`rounded-full px-8 py-2.5 text-[15px] font-semibold transition ${
               activeTab === 'cart'
-                ? 'bg-brand text-white'
+                ? 'bg-brand-gradient text-white'
                 : 'bg-transparent text-brand'
             }`}
           >

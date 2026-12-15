@@ -6,7 +6,7 @@ const stats = [
 
 const Stats = () => {
   return (
-    <section className="bg-brand py-12 text-white">
+    <section className="bg-brand-gradient py-12 text-white">
       <div className="page-container">
         <div className="grid grid-cols-3 divide-x divide-white/40 text-center">
           {stats.map((item) => (

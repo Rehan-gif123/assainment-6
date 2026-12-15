@@ -7,11 +7,15 @@ export default {
     extend: {
       colors: {
         brand: {
-          DEFAULT: '#801AF8',
-          dark: '#7225F7',
+          DEFAULT: '#4F39F6',
+          end: '#9514FA',
+          dark: '#4F39F6',
           soft: '#F3E8FF',
           muted: '#EDE4FF',
         },
+      },
+      backgroundImage: {
+        'brand-gradient': 'linear-gradient(90deg, #4F39F6 0%, #9514FA 100%)',
       },
       fontFamily: {
         sans: [
@@ -34,9 +38,9 @@ export default {
     themes: [
       {
         digitools: {
-          primary: '#801AF8',
-          secondary: '#7225F7',
-          accent: '#801AF8',
+          primary: '#4F39F6',
+          secondary: '#9514FA',
+          accent: '#9514FA',
           neutral: '#171717',
           'base-100': '#ffffff',
           info: '#3ABFF8',

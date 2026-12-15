@@ -2,8 +2,12 @@ const Navbar = ({ cartCount }) => {
   return (
     <header className="w-full bg-white">
       <nav className="page-container flex h-[80px] items-center justify-between">
-        <a href="#" className="text-[22px] font-bold text-brand">
-          DigiTools
+        <a href="#" className="inline-flex items-center">
+          <img
+            src="/images/digi-tools.png"
+            alt="DigiTools"
+            className="h-7 w-auto object-contain"
+          />
         </a>
 
         <ul className="flex items-center gap-8 text-[14px] font-medium text-[#4B5563]">
@@ -40,22 +44,13 @@ const Navbar = ({ cartCount }) => {
             className="relative text-[#171717]"
             aria-label="Cart"
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              strokeWidth={1.8}
-              stroke="currentColor"
-              className="h-[22px] w-[22px]"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
-              />
-            </svg>
+            <img
+              src="/images/products/shopping-cart.png"
+              alt="Cart"
+              className="h-4 w-4 object-contain"
+            />
             {cartCount > 0 && (
-              <span className="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-brand px-1 text-[10px] font-semibold text-white">
+              <span className="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-brand-gradient px-1 text-[10px] font-semibold text-white">
                 {cartCount}
               </span>
             )}
@@ -67,7 +62,7 @@ const Navbar = ({ cartCount }) => {
 
           <a
             href="#products"
-            className="rounded-full bg-brand px-5 py-2.5 text-[14px] font-semibold text-white"
+            className="rounded-full bg-brand-gradient px-5 py-2.5 text-[14px] font-semibold text-white"
           >
             Get Started
           </a>
