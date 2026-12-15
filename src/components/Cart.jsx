@@ -52,7 +52,7 @@ const Cart = ({ cartItems, onRemove, onCheckout }) => {
           <button
             type="button"
             onClick={onCheckout}
-            className="btn mt-6 w-full rounded-full border-none bg-brand text-[16px] font-semibold text-white hover:bg-brand-dark"
+            className="btn mt-6 h-12 min-h-0 w-full rounded-full border-none bg-brand text-[16px] font-semibold normal-case text-white hover:bg-brand-dark"
           >
             Proceed To Checkout
           </button>

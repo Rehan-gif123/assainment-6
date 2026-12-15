@@ -36,7 +36,7 @@ const ProductCard = ({ product, onBuyNow }) => {
       </p>
 
       <p className="mb-4 text-[28px] font-extrabold text-[#171717]">
-        ${product.price}
+        <span>{`$${product.price}`}</span>
         <span className="text-[16px] font-semibold text-[#6B7280]">
           {formatPeriod(product.period)}
         </span>
@@ -68,7 +68,7 @@ const ProductCard = ({ product, onBuyNow }) => {
       <button
         type="button"
         onClick={() => onBuyNow(product)}
-        className="btn w-full rounded-full border-none bg-brand text-[15px] font-semibold text-white hover:bg-brand-dark"
+        className="btn h-12 min-h-0 w-full rounded-full border-none bg-brand text-[15px] font-semibold normal-case text-white hover:bg-brand-dark"
       >
         Buy Now
       </button>

@@ -123,7 +123,7 @@ const Pricing = () => {
 
             <button
               type="button"
-              className={`btn mt-8 w-full rounded-full border-none text-[15px] font-semibold ${
+              className={`btn mt-8 h-12 min-h-0 w-full rounded-full border-none text-[15px] font-semibold normal-case ${
                 plan.featured
                   ? 'bg-white text-brand hover:bg-white/90'
                   : 'bg-brand text-white hover:bg-brand-dark'
